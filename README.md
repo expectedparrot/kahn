@@ -9,6 +9,8 @@
 
 kahn structures strategic uncertainty work into environmental forces, critical uncertainties, a two-axis scenario matrix, strategic options, and a final scenario report. The agent uses it to facilitate scenario planning with the user, separating known forces from uncertain drivers, selecting the two most consequential uncertainties, generating scenario narratives, and evaluating options across futures.
 
+Planning a study with Kahn? Read the [workflow guide](kahn/docs_content/agent-workflow.md) before drafting the plan. It is available before installation.
+
 ## Installation
 
 Kahn requires Python 3.11 or newer. Install the current Kahn and EDSL `main`
